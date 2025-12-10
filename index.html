@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memory Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Our Memory Book - Esraa and Youssef</h1>
+    </header>
+
+    <div id="passwordOverlay" class="overlay">
+        <div class="password-box">
+            <h1>Enter the Password</h1>
+            <input type="password" id="passwordInput" placeholder="Password">
+            <button id="submitPassword">Enter</button>
+            <span id="passwordError" class="error hidden"></span>
+        </div>
+    </div>
+
+    <div id="mainContent" class="hidden">
+        
+        <div id="book-area">
+            <div class="book-wrap">
+                <div id="book" class="book">
+                    <div class="back-cover"></div>
+                    <div id="bookCover" class="cover">
+                        <h2>Our Memories</h2>
+                        <p>A secret journal for us</p>
+                    </div>
+                    <div id="leftPage" class="page left-page"></div>
+                    <div id="rightPage" class="page right-page"></div>
+                </div>
+            </div>
+            
+            <div id="navigationControls">
+                <button id="prevBtn" aria-label="Previous Page">&lt;</button>
+                <button id="nextBtn" aria-label="Next Page">&gt;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
